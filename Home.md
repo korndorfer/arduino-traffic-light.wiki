@@ -11,6 +11,7 @@ The pedestrian traffic light can be triggered by pressing a button, like real wo
 * Arduino UNO
 * 5 5mm leds (2 red, 2 green and 1 yellow)
 * 6 1/8 W resistors (5 200 Ω and 1 2kΩ)
+* push-button
 * mini protoboard
 * coloured wires
 * 3D printed traffic lights with 3 leds (car) and 2 leds (pedestrian).
